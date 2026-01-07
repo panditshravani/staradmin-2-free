@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>MGMU - Teacher Management</title>
+    <!-- plugins:css -->
+    <link rel="stylesheet" href="../assets/vendors/feather/feather.css">
+    <link rel="stylesheet" href="../assets/vendors/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="../assets/vendors/ti-icons/css/themify-icons.css">
+    <link rel="stylesheet" href="../assets/vendors/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../assets/vendors/typicons/typicons.css">
+    <link rel="stylesheet" href="../assets/vendors/simple-line-icons/css/simple-line-icons.css">
+    <link rel="stylesheet" href="../assets/vendors/css/vendor.bundle.base.css">
+    <link rel="stylesheet" href="../assets/vendors/bootstrap-datepicker/bootstrap-datepicker.min.css">
+    <!-- endinject -->
+    <!-- inject:css -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- endinject -->
+    <link rel="shortcut icon" href="../assets/images/favicon.png" />
+  </head>
+  <body>
+    <div class="container-scroller">
+      <!-- partial:../partials/_navbar.html -->
+      <nav class="navbar default-layout col-lg-12 col-12 p-0 fixed-top d-flex align-items-top flex-row">
+        <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-start">
+          <div class="me-3">
+            <button class="navbar-toggler navbar-toggler align-self-center" type="button" data-bs-toggle="minimize">
+              <span class="icon-menu"></span>
+            </button>
+          </div>
+          <div>
+            <a class="navbar-brand brand-logo" href="../index.html">
+              MGMU IQAC
+            </a>
+            <a class="navbar-brand brand-logo-mini" href="../index.html">
+              MGMU IQAC
+            </a>
+          </div>
+        </div>
+        <div class="navbar-menu-wrapper d-flex align-items-top">
+          <ul class="navbar-nav">
+            <li class="nav-item fw-semibold d-none d-lg-block ms-0">
+              <h1 class="welcome-text">Teacher Management, <span class="text-black fw-bold">Admin</span></h1>
+              <h3 class="welcome-sub-text">Manage teachers in your system</h3>
+            </li>
+          </ul>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown d-none d-lg-block">
+              <a class="nav-link count-indicator" id="notificationDropdown" href="#" data-bs-toggle="dropdown">
+                <i class="icon-bell"></i>
+                <span class="count"></span>
+              </a>
+              <div class="dropdown-menu dropdown-menu-right navbar-dropdown preview-list pb-0" aria-labelledby="notificationDropdown">
+                <a class="dropdown-item py-3 border-bottom">
+                  <p class="mb-0 fw-medium float-start">You have 4 new notifications </p>
+                  <span class="badge badge-pill badge-primary float-end">View all</span>
+                </a>
+              </div>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link count-indicator" id="countDropdown" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="icon-mail icon-lg"></i>
+              </a>
+            </li>
+            <li class="nav-item dropdown d-none d-lg-block user-dropdown">
+              <a class="nav-link" id="UserDropdown" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                <img class="img-xs rounded-circle" src="../assets/images/faces/face8.jpg" alt="Profile image">
+              </a>
+              <div class="dropdown-menu dropdown-menu-right navbar-dropdown" aria-labelledby="UserDropdown">
+                <div class="dropdown-header text-center">
+                  <img class="img-md rounded-circle" src="../assets/images/faces/face8.jpg" alt="Profile image">
+                  <p class="mb-1 mt-3 fw-semibold">Allen Moreno</p>
+                  <p class="fw-light text-muted mb-0">allenmoreno@gmail.com</p>
+                </div>
+                <a class="dropdown-item"><i class="dropdown-item-icon mdi mdi-account-outline text-primary me-2"></i> My Profile</a>
+                <a class="dropdown-item"><i class="dropdown-item-icon mdi mdi-message-text-outline text-primary me-2"></i> Messages</a>
+                <a class="dropdown-item"><i class="dropdown-item-icon mdi mdi-calendar-check-outline text-primary me-2"></i> Activity</a>
+                <a class="dropdown-item"><i class="dropdown-item-icon mdi mdi-help-circle-outline text-primary me-2"></i> FAQ</a>
+                <a class="dropdown-item"><i class="dropdown-item-icon mdi mdi-power text-primary me-2"></i>Sign Out</a>
+              </div>
+            </li>
+          </ul>
+          <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center" type="button" data-bs-toggle="offcanvas">
+            <span class="mdi mdi-menu"></span>
+          </button>
+        </div>
+      </nav>
+      <!-- partial -->
+      <!-- partial:../partials/_sidebar.html -->
+      <nav class="sidebar sidebar-offcanvas" id="sidebar">
+        <ul class="nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">
+              <i class="mdi mdi-grid-large menu-icon"></i>
+              <span class="menu-title">Dashboard</span>
+            </a>
+          </li>
+          <li class="nav-item nav-category">Management</li>
+          <li class="nav-item">
+            <a class="nav-link" href="teacher-management.html">
+              <i class="menu-icon mdi mdi-account-multiple"></i>
+              <span class="menu-title">Teacher Management</span>
+            </a>
+          </li>
+          <li class="nav-item nav-category">UI Elements</li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#ui-basic" aria-expanded="false" aria-controls="ui-basic">
+              <i class="menu-icon mdi mdi-floor-plan"></i>
+              <span class="menu-title">UI Elements</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="ui-basic">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"> <a class="nav-link" href="../ui-features/buttons.html">Buttons</a></li>
+                <li class="nav-item"> <a class="nav-link" href="../ui-features/dropdowns.html">Dropdowns</a></li>
+                <li class="nav-item"> <a class="nav-link" href="../ui-features/typography.html">Typography</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item nav-category">Forms and Datas</li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#form-elements" aria-expanded="false" aria-controls="form-elements">
+              <i class="menu-icon mdi mdi-card-text-outline"></i>
+              <span class="menu-title">Form elements</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="form-elements">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"><a class="nav-link" href="../forms/basic_elements.html">Basic Elements</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#charts" aria-expanded="false" aria-controls="charts">
+              <i class="menu-icon mdi mdi-chart-line"></i>
+              <span class="menu-title">Charts</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="charts">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"> <a class="nav-link" href="../charts/chartjs.html">ChartJs</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#tables" aria-expanded="false" aria-controls="tables">
+              <i class="menu-icon mdi mdi-table"></i>
+              <span class="menu-title">Tables</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="tables">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"> <a class="nav-link" href="../tables/basic-table.html">Basic table</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item nav-category">pages</li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#auth" aria-expanded="false" aria-controls="auth">
+              <i class="menu-icon mdi mdi-account-circle-outline"></i>
+              <span class="menu-title">User Pages</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="auth">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"> <a class="nav-link" href="../samples/login.html"> Login </a></li>
+                <li class="nav-item"> <a class="nav-link" href="../samples/register.html"> Register </a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item nav-category">help</li>
+          <li class="nav-item">
+            <a class="nav-link" href="../docs/documentation.html">
+              <i class="menu-icon mdi mdi-file-document"></i>
+              <span class="menu-title">Documentation</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <!-- partial -->
+      <div class="main-panel">
+        <div class="content-wrapper">
+          <div class="row">
+            <!-- Add Teacher Form -->
+            <div class="col-lg-12 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Add New Teacher</h4>
+                  <form id="addTeacherForm" class="forms-sample">
+                    <div class="row">
+                      <div class="col-md-6">
+                        <div class="form-group">
+                          <label for="teacherName">Name</label>
+                          <input type="text" class="form-control" id="teacherName" placeholder="Enter teacher name" required>
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="form-group">
+                          <label for="teacherEmail">Email</label>
+                          <input type="email" class="form-control" id="teacherEmail" placeholder="Enter email address" required>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-md-6">
+                        <div class="form-group">
+                          <label for="teacherSubject">Subject</label>
+                          <input type="text" class="form-control" id="teacherSubject" placeholder="Enter subject" required>
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="form-group">
+                          <label for="teacherPhone">Phone</label>
+                          <input type="tel" class="form-control" id="teacherPhone" placeholder="Enter phone number" required>
+                        </div>
+                      </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary me-2">Add Teacher</button>
+                    <button type="reset" class="btn btn-light">Cancel</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- Teachers Table -->
+            <div class="col-lg-12 grid-margin stretch-card">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">Teachers List</h4>
+                  <div class="table-responsive">
+                    <table class="table table-striped" id="teachersTable">
+                      <thead>
+                        <tr>
+                          <th>Teacher ID</th>
+                          <th>Name</th>
+                          <th>Email</th>
+                          <th>Subject</th>
+                          <th>Phone</th>
+                          <th>Actions</th>
+                        </tr>
+                      </thead>
+                      <tbody id="teachersTableBody">
+                        <!-- Teachers will be added here dynamically -->
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- content-wrapper ends -->
+        <!-- partial:../partials/_footer.html -->
+        <footer class="footer">
+          <div class="d-sm-flex justify-content-center justify-content-sm-between">
+            <span class="text-muted text-center text-sm-left d-block d-sm-inline-block">Copyright © 2021 <a href="https://www.bootstrapdash.com/" target="_blank">BootstrapDash</a>. All rights reserved.</span>
+            <span class="float-none float-sm-right d-block mt-1 mt-sm-0 text-center">Hand-crafted & made with <i class="ti-heart text-danger ml-1"></i></span>
+          </div>
+        </footer>
+        <!-- partial -->
+      </div>
+      <!-- main-panel ends -->
+    </div>
+    <!-- page-body-wrapper ends -->
+    </div>
+    <!-- container-scroller -->
+
+    <!-- Edit Teacher Modal -->
+    <div class="modal fade" id="editTeacherModal" tabindex="-1" aria-labelledby="editTeacherModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="editTeacherModalLabel">Edit Teacher</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form id="editTeacherForm">
+              <input type="hidden" id="editTeacherId">
+              <div class="mb-3">
+                <label for="editTeacherName" class="form-label">Name</label>
+                <input type="text" class="form-control" id="editTeacherName" required>
+              </div>
+              <div class="mb-3">
+                <label for="editTeacherEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="editTeacherEmail" required>
+              </div>
+              <div class="mb-3">
+                <label for="editTeacherSubject" class="form-label">Subject</label>
+                <input type="text" class="form-control" id="editTeacherSubject" required>
+              </div>
+              <div class="mb-3">
+                <label for="editTeacherPhone" class="form-label">Phone</label>
+                <input type="tel" class="form-control" id="editTeacherPhone" required>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" id="saveEditBtn">Save Changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- plugins:js -->
+    <script src="../assets/vendors/js/vendor.bundle.base.js"></script>
+    <!-- endinject -->
+    <!-- inject:js -->
+    <script src="../assets/js/off-canvas.js"></script>
+    <script src="../assets/js/template.js"></script>
+    <script src="../assets/js/settings.js"></script>
+    <script src="../assets/js/hoverable-collapse.js"></script>
+    <!-- endinject -->
+
+    <script>
+      // Teacher Management JavaScript
+      // Array to store teachers data
+      let teachers = [];
+      let nextTeacherId = 1;
+
+      // DOM elements
+      const addTeacherForm = document.getElementById('addTeacherForm');
+      const teachersTableBody = document.getElementById('teachersTableBody');
+      const editTeacherModal = new bootstrap.Modal(document.getElementById('editTeacherModal'));
+      const editTeacherForm = document.getElementById('editTeacherForm');
+      const saveEditBtn = document.getElementById('saveEditBtn');
+
+      // Form validation patterns
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const phonePattern = /^\d{10}$/;
+
+      // Initialize the application
+      document.addEventListener('DOMContentLoaded', function() {
+        // Add some sample data
+        addSampleTeachers();
+        renderTeachersTable();
+      });
+
+      // Add sample teachers for demonstration
+      function addSampleTeachers() {
+        const sampleTeachers = [
+          { name: 'John Smith', email: 'john.smith@school.com', subject: 'Mathematics', phone: '1234567890' },
+          { name: 'Sarah Johnson', email: 'sarah.johnson@school.com', subject: 'English', phone: '0987654321' },
+          { name: 'Mike Davis', email: 'mike.davis@school.com', subject: 'Science', phone: '1122334455' }
+        ];
+
+        sampleTeachers.forEach(teacher => {
+          addTeacher(teacher.name, teacher.email, teacher.subject, teacher.phone);
+        });
+      }
+
+      // Add teacher function
+      function addTeacher(name, email, subject, phone) {
+        const teacher = {
+          id: nextTeacherId++,
+          name: name.trim(),
+          email: email.trim(),
+          subject: subject.trim(),
+          phone: phone.trim()
+        };
+        teachers.push(teacher);
+      }
+
+      // Render teachers table
+      function renderTeachersTable() {
+        teachersTableBody.innerHTML = '';
+
+        if (teachers.length === 0) {
+          const emptyRow = document.createElement('tr');
+          emptyRow.innerHTML = '<td colspan="6" class="text-center">No teachers found. Add a teacher to get started.</td>';
+          teachersTableBody.appendChild(emptyRow);
+          return;
+        }
+
+        teachers.forEach(teacher => {
+          const row = document.createElement('tr');
+          row.innerHTML = `
+            <td>${teacher.id}</td>
+            <td>${teacher.name}</td>
+            <td>${teacher.email}</td>
+            <td>${teacher.subject}</td>
+            <td>${teacher.phone}</td>
+            <td>
+              <button class="btn btn-sm btn-outline-primary me-2" onclick="editTeacher(${teacher.id})">
+                <i class="mdi mdi-pencil"></i> Edit
+              </button>
+              <button class="btn btn-sm btn-outline-danger" onclick="deleteTeacher(${teacher.id})">
+                <i class="mdi mdi-delete"></i> Delete
+              </button>
+            </td>
+          `;
+          teachersTableBody.appendChild(row);
+        });
+      }
+
+      // Handle add teacher form submission
+      addTeacherForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('teacherName').value;
+        const email = document.getElementById('teacherEmail').value;
+        const subject = document.getElementById('teacherSubject').value;
+        const phone = document.getElementById('teacherPhone').value;
+
+        // Validation
+        if (!validateTeacherData(name, email, subject, phone)) {
+          return;
+        }
+
+        // Check for duplicate email
+        if (teachers.some(t => t.email.toLowerCase() === email.toLowerCase())) {
+          alert('A teacher with this email already exists!');
+          return;
+        }
+
+        // Add teacher
+        addTeacher(name, email, subject, phone);
+        renderTeachersTable();
+
+        // Reset form
+        addTeacherForm.reset();
+
+        // Show success message
+        alert('Teacher added successfully!');
+      });
+
+      // Edit teacher function
+      function editTeacher(id) {
+        const teacher = teachers.find(t => t.id === id);
+        if (!teacher) return;
+
+        // Populate edit form
+        document.getElementById('editTeacherId').value = teacher.id;
+        document.getElementById('editTeacherName').value = teacher.name;
+        document.getElementById('editTeacherEmail').value = teacher.email;
+        document.getElementById('editTeacherSubject').value = teacher.subject;
+        document.getElementById('editTeacherPhone').value = teacher.phone;
+
+        // Show modal
+        editTeacherModal.show();
+      }
+
+      // Handle save edit button click
+      saveEditBtn.addEventListener('click', function() {
+        const id = parseInt(document.getElementById('editTeacherId').value);
+        const name = document.getElementById('editTeacherName').value;
+        const email = document.getElementById('editTeacherEmail').value;
+        const subject = document.getElementById('editTeacherSubject').value;
+        const phone = document.getElementById('editTeacherPhone').value;
+
+        // Validation
+        if (!validateTeacherData(name, email, subject, phone)) {
+          return;
+        }
+
+        // Check for duplicate email (excluding current teacher)
+        if (teachers.some(t => t.id !== id && t.email.toLowerCase() === email.toLowerCase())) {
+          alert('Another teacher with this email already exists!');
+          return;
+        }
+
+        // Update teacher
+        const teacherIndex = teachers.findIndex(t => t.id === id);
+        if (teacherIndex !== -1) {
+          teachers[teacherIndex] = {
+            id: id,
+            name: name.trim(),
+            email: email.trim(),
+            subject: subject.trim(),
+            phone: phone.trim()
+          };
+          renderTeachersTable();
+          editTeacherModal.hide();
+          alert('Teacher updated successfully!');
+        }
+      });
+
+      // Delete teacher function
+      function deleteTeacher(id) {
+        if (confirm('Are you sure you want to delete this teacher?')) {
+          teachers = teachers.filter(t => t.id !== id);
+          renderTeachersTable();
+          alert('Teacher deleted successfully!');
+        }
+      }
+
+      // Validation function
+      function validateTeacherData(name, email, subject, phone) {
+        if (!name.trim()) {
+          alert('Please enter a name.');
+          return false;
+        }
+
+        if (!emailPattern.test(email)) {
+          alert('Please enter a valid email address.');
+          return false;
+        }
+
+        if (!subject.trim()) {
+          alert('Please enter a subject.');
+          return false;
+        }
+
+        if (!phonePattern.test(phone.replace(/\D/g, ''))) {
+          alert('Please enter a valid 10-digit phone number.');
+          return false;
+        }
+
+        return true;
+      }
+    </script>
+  </body>
+</html>
